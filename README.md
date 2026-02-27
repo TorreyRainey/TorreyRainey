@@ -1,16 +1,22 @@
-## Hi there 👋
+## 👋 Hi, I am Torrey Rainey  
 
-<!--
-**TorreyRainey/TorreyRainey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freshman | Computer Science Major at Kentucky State University 
 
-Here are some ideas to get you started:
+## About me 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a first-year Computer Science student at Kentucky State University building a strong foundation in programming and problem solving.
+
+I have learned Python and am currently learning C++.
+
+I am focused on:
+- Strengthening programming fundamentals
+- Understanding data structures and algorithms
+- Developing strong problem-solving skills
+- Gaining experience with Git and GitHub
+
+## Goals
+
+- Improve my coding skills each semester
+- Build small academic and personal projects
+- Gain internship experience in the future
+- Continue growing in computer science
